@@ -1,12 +1,12 @@
-# SLA/OLA Manager pour GLPI 11 et 12
+# <img src="https://raw.githubusercontent.com/UXLINE/slamanager-distribution/refs/heads/main/slamanager/logo.png" width="48" height="48" alt="Logo SLA/OLA Manager"> SLA/OLA Manager pour GLPI 11 et 12
 
 [Mise en place](https://github.com/UXLINE/slamanager-distribution/wiki)  ·  [Pilotage et alertes](https://github.com/UXLINE/slamanager-distribution/wiki/Pilotage)  ·  [Droits et échanges JSON](https://github.com/UXLINE/slamanager-distribution/wiki/Echanges)
 
-**2.0.1** · Version stable UXLINE · GPL-3.0-or-later
+**2.0.2** · Version stable UXLINE · GPL-3.0-or-later
 
-[Télécharger le ZIP installable](https://github.com/UXLINE/slamanager-distribution/releases/download/2.0.1/slamanager-2.0.1.zip)  ·  [Version GitHub](https://github.com/UXLINE/slamanager-distribution/releases/tag/2.0.1)  ·  [Sources 2.0.1](https://github.com/UXLINE/slamanager-distribution/tree/2.0.1)
+[Télécharger le ZIP installable](https://github.com/UXLINE/slamanager-distribution/releases/download/2.0.2/slamanager-2.0.2.zip)  ·  [Version GitHub](https://github.com/UXLINE/slamanager-distribution/releases/tag/2.0.2)  ·  [Sources 2.0.2](https://github.com/UXLINE/slamanager-distribution/tree/2.0.2)
 
-[XML de la Marketplace](https://raw.githubusercontent.com/UXLINE/slamanager-distribution/refs/heads/main/slamanager.xml) · [Contrôles techniques](https://github.com/UXLINE/slamanager-distribution/blob/2.0.1/docs/controles.md) · [Empreintes SHA-256](https://github.com/UXLINE/slamanager-distribution/releases/download/2.0.1/SHA256SUMS)
+[XML de la Marketplace](https://raw.githubusercontent.com/UXLINE/slamanager-distribution/refs/heads/main/slamanager.xml) · [Contrôles techniques](https://github.com/UXLINE/slamanager-distribution/blob/2.0.2/docs/controles.md) · [Empreintes SHA-256](https://github.com/UXLINE/slamanager-distribution/releases/download/2.0.2/SHA256SUMS)
 
 Le dépôt est public. Sur GLPI Cloud, l’accès depuis la Marketplace dépend du référencement du plugin pour chaque instance. Les demandes d’autorisation doivent passer par le support privé.
 
@@ -79,6 +79,6 @@ Sous GLPI 11, l’OLA se rattache au ticket. Sous GLPI 12, chaque groupe support
 
 ## Périmètre de la recette
 
-Les tests d’intégration couvrent GLPI 11.0.11, 11.0.14, 12.0.1 et 12.0.3. Les parcours web ont été rejoués sur 11.0.11 et 12.0.1. Les origines ont été simulées dans GLPI. Les flux réels et le calendrier du client restent à contrôler.
+Les tests d’intégration de la version 2.0.1 couvrent GLPI 11.0.11, 11.0.14, 12.0.1 et 12.0.3. Les parcours web ont été rejoués sur 11.0.11 et 12.0.1. Les origines ont été simulées dans GLPI. Les flux réels et le calendrier du client restent à contrôler.
 
 [Mise en place](https://github.com/UXLINE/slamanager-distribution/wiki)  ·  [Pilotage et alertes](https://github.com/UXLINE/slamanager-distribution/wiki/Pilotage)  ·  [Droits et échanges JSON](https://github.com/UXLINE/slamanager-distribution/wiki/Echanges)
