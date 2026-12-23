@@ -39,8 +39,8 @@ L’export passe par un formulaire lié à la session et à la révision. L’an
 | Import autorisé puis export sans modification | Règles équivalentes après normalisation |
 | Utilisateur sans autorisation de publication | Aucune modification des règles natives |
 
-La version 2.0.1 interprète les documents comme des données. Le format version 2 contrôle les champs autorisés, les types, la profondeur et le volume, avec 1 à 100 règles et 1 à 16 objectifs par règle. Une règle de structure valide peut malgré tout viser un périmètre métier trop large. Simulez les cas représentatifs avant de publier.
+Le plugin interprète les documents comme des données. Le format version 2 contrôle les champs autorisés, les types, la profondeur et le volume, avec 1 à 100 règles et 1 à 16 objectifs par règle. Une règle de structure valide peut malgré tout viser un périmètre métier trop large. Simulez les cas représentatifs avant de publier.
 
-[Résultats et limites des contrôles de la version 2.0.1](https://github.com/UXLINE/slamanager-distribution/blob/2.0.1/docs/controles.md) · Ces essais ne garantissent pas l’absence de faille et ne remplacent pas un audit indépendant.
+[Résultats et limites des contrôles des versions 2.0.1 et 2.0.2](https://github.com/UXLINE/slamanager-distribution/blob/2.0.2/docs/controles.md) · Ces essais ne garantissent pas l’absence de faille et ne remplacent pas un audit indépendant.
 
 [Mise en place](https://github.com/UXLINE/slamanager-distribution/wiki)  ·  [Pilotage et alertes](https://github.com/UXLINE/slamanager-distribution/wiki/Pilotage)  ·  [Droits et échanges JSON](https://github.com/UXLINE/slamanager-distribution/wiki/Echanges)
